@@ -1,0 +1,74 @@
+/* 03 野兽派 —— 高饱和色块、4px 黑边、硬投影、等宽标签 */
+:root{--y:#ffe93d;--b:#1a1aff;--p:#ff5ea8;--ink:#000;--paper:#fffdf2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--y);color:var(--ink);
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--ink);text-decoration:none;border-bottom:3px solid var(--b)}
+a:hover{background:var(--b);color:var(--y)}
+h1,h2{margin:0;font-weight:900;letter-spacing:-.02em}
+.hd{background:var(--paper);border-bottom:4px solid var(--ink)}
+.hd-in{max-width:1180px;margin:0 auto;padding:14px 22px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.mark{font-family:"SF Mono",Menlo,Consolas,monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase;background:var(--ink);color:var(--y);padding:6px 10px;border:0}
+.mini{display:flex;gap:8px;flex-wrap:wrap;font-family:"SF Mono",Menlo,Consolas,monospace;font-size:11.5px}
+.mini a{border:2px solid var(--ink);padding:5px 9px;background:#fff}
+.mini a:hover{background:var(--p);color:#000}
+.intro{max-width:1180px;margin:0 auto;padding:64px 22px 40px}
+.kicker{display:inline-block;font-family:"SF Mono",Menlo,Consolas,monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+  background:var(--p);border:3px solid var(--ink);padding:6px 12px;margin:0 0 26px;transform:rotate(-1.4deg)}
+.intro h1{font-size:clamp(38px,7vw,78px);line-height:.98;text-transform:none;max-width:14em;
+  background:var(--paper);display:inline-block;padding:4px 10px;box-shadow:8px 8px 0 var(--b)}
+.lead{font-size:18px;max-width:30em;margin:28px 0 0;background:var(--paper);border:4px solid var(--ink);padding:20px 22px;box-shadow:8px 8px 0 var(--ink)}
+.act{margin-top:32px;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.btn{background:var(--b);color:#fff;border:4px solid var(--ink);padding:14px 26px;font-weight:900;font-size:14px;letter-spacing:.04em;box-shadow:6px 6px 0 var(--ink)}
+.btn:hover{background:var(--p);color:var(--ink);transform:translate(2px,2px);box-shadow:4px 4px 0 var(--ink)}
+.lnk{font-family:"SF Mono",Menlo,Consolas,monospace;font-size:12.5px;border-bottom:3px solid var(--ink)}
+.body{max-width:1180px;margin:0 auto;padding:30px 22px 20px;display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.pt{background:var(--paper);border:4px solid var(--ink);padding:24px;box-shadow:8px 8px 0 var(--ink);margin:0}
+.pt:nth-child(2n){background:#e9f4ff}
+.pt:nth-child(3n){background:#fff0f6}
+.pt .no{font-family:"SF Mono",Menlo,Consolas,monospace;font-size:34px;font-weight:700;margin:0 0 6px;color:var(--b);line-height:1}
+.pt h2{font-size:21px;line-height:1.35;margin-bottom:10px;text-transform:none}
+.pt p{margin:0;font-size:15.5px}
+.qa{max-width:1180px;margin:0 auto;padding:40px 22px 20px}
+.qa h2{font-size:11px;font-family:"SF Mono",Menlo,Consolas,monospace;letter-spacing:.18em;text-transform:uppercase;
+  background:var(--ink);color:var(--y);display:inline-block;padding:6px 10px;margin-bottom:20px}
+.qa details{background:var(--paper);border:3px solid var(--ink);margin-bottom:10px;padding:14px 18px}
+.qa summary{cursor:pointer;list-style:none;font-weight:800;font-size:17px}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary:before{content:"▶ ";color:var(--b);font-size:12px}
+.qa details[open] summary:before{content:"▼ "}
+.qa details p{margin:10px 0 0;font-size:15px;border-top:2px dashed var(--ink);padding-top:10px}
+.next{max-width:1180px;margin:0 auto;padding:24px 22px 60px}
+.next h2{font-size:11px;font-family:"SF Mono",Menlo,Consolas,monospace;letter-spacing:.18em;text-transform:uppercase;
+  background:var(--ink);color:var(--y);display:inline-block;padding:6px 10px;margin-bottom:18px}
+.next ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:10px}
+.next li{background:var(--paper);border:3px solid var(--ink);padding:10px 14px;font-weight:700;font-size:14px;box-shadow:4px 4px 0 var(--ink)}
+.next li a{border:0}
+.cta{background:var(--b);color:#fff;border-top:4px solid var(--ink);border-bottom:4px solid var(--ink);padding:64px 22px}
+.cta>*{max-width:1180px;margin-left:auto;margin-right:auto}
+.cta h2{font-size:clamp(26px,4.4vw,50px);line-height:1.05;max-width:18em;text-shadow:4px 4px 0 var(--ink)}
+.cta p{color:#dfe2ff;font-size:16px;max-width:40em;margin:16px auto 24px}
+.cta .tel a{color:#fff;background:var(--p);border:4px solid var(--ink);padding:8px 14px;font-weight:900;box-shadow:5px 5px 0 var(--ink);display:inline-block;margin:0 4px}
+.ft{background:var(--paper);padding:48px 22px 36px;font-size:13px}
+.ft>*{max-width:1180px;margin-left:auto;margin-right:auto}
+.gmap-t{font-family:"SF Mono",Menlo,Consolas,monospace;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;margin:0 0 16px;font-weight:700}
+.gmap-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:20px 26px}
+.gmap-h{font-size:12px;font-weight:900;margin:0 0 6px}
+.gmap ul{list-style:none;margin:0;padding:0}
+.gmap li{margin:2px 0;font-size:12.5px;line-height:1.7}
+.gmap a{border-bottom:2px solid var(--b)}
+.fine{border-top:3px solid var(--ink);margin-top:24px;padding-top:16px;font-size:11.5px;line-height:1.85;font-family:"SF Mono",Menlo,Consolas,monospace}
+.callbar{display:none}
+@media(max-width:860px){
+  .body{grid-template-columns:1fr}
+  .gmap-cols{grid-template-columns:1fr 1fr}
+}
+@media(max-width:620px){
+  body{padding-bottom:56px}
+  .intro{padding:44px 16px 28px}
+  .intro h1{font-size:34px;line-height:1.25;box-shadow:5px 5px 0 var(--b)}
+  .body,.qa,.next{padding-left:16px;padding-right:16px}
+  .callbar{display:block;position:fixed;left:0;right:0;bottom:0;background:var(--b);color:#fff;text-align:center;padding:14px;font-size:14px;font-weight:900;z-index:40;border:0;border-top:4px solid var(--ink)}
+}
+/* 名片块配色 */
+.bio-sec{--bio-accent:#1a1aff;}.bio-sec .bio-qr img{background:#fff}

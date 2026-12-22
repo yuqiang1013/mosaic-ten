@@ -1,0 +1,31 @@
+/* 律师介绍 · 名片块（固定白底深字，任何主题下都可读） */
+.bio-sec{background:#ffffff;color:#171a1f;padding:76px 0;border-top:1px solid rgba(0,0,0,.08)}
+.bio-in{max-width:1120px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:176px minmax(0,1fr) 248px;gap:40px;align-items:start}
+.bio-photo{width:176px;height:auto;display:block;border-radius:6px;box-shadow:0 10px 28px rgba(20,20,20,.18)}
+.bio-k{margin:0 0 10px;font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:#8a6b32}
+.bio-txt h2{margin:0 0 14px;font-size:23px;line-height:1.5;letter-spacing:.01em;color:#14161a;font-weight:700}
+.bio-txt .bio-p{margin:0 0 18px;font-size:15px;line-height:2;color:#525a68}
+.bio-facts{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 26px}
+.bio-facts li{font-size:13.5px;line-height:1.85;color:#525a68}
+.bio-facts b{display:block;font-size:10.5px;letter-spacing:.18em;color:#14161a;opacity:.5;font-weight:600;margin-bottom:2px}
+.bio-facts a{color:#14161a;text-decoration:none;border-bottom:1px solid rgba(20,22,26,.25)}
+.bio-qr{justify-self:end;text-align:center}
+.bio-qr img{width:218px;height:auto;display:block;border:1px solid #e3e3e3;border-radius:10px;background:#fff;padding:6px}
+.bio-qr p{margin:10px 0 0;font-size:12px;letter-spacing:.04em;line-height:1.7;color:#5f6673}
+@media(max-width:920px){
+  .bio-in{grid-template-columns:132px minmax(0,1fr);gap:24px}
+  .bio-photo{width:132px}
+  .bio-qr{grid-column:1/-1;justify-self:start;display:flex;align-items:center;gap:18px;text-align:left}
+  .bio-qr img{width:158px}
+  .bio-qr p{margin:0}
+}
+@media(max-width:560px){
+  .bio-sec{padding:48px 0}
+  .bio-in{grid-template-columns:1fr;padding:0 18px;gap:18px}
+  .bio-photo{width:112px}
+  .bio-txt h2{font-size:19px;line-height:1.5}
+  .bio-txt .bio-p{font-size:14.5px;line-height:1.95}
+  .bio-facts{grid-template-columns:1fr}
+  .bio-qr{flex-direction:column;align-items:flex-start;gap:10px}
+  .bio-qr img{width:152px}
+}

@@ -1,0 +1,66 @@
+/* 05 禅意水墨 —— 宣纸底、极窄单列、竖排标题、留白、细宋体 */
+:root{--paper:#f7f5ef;--ink:#242422;--ink2:#5c5b55;--hair:#d8d4c8;--seal:#9c3b2e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:"Songti SC","Noto Serif SC",Georgia,serif;font-size:15.5px;line-height:2.3;letter-spacing:.04em;
+  background-image:radial-gradient(circle at 20% 10%,rgba(0,0,0,.025),transparent 60%)}
+a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--hair)}
+a:hover{color:var(--seal);border-color:var(--seal)}
+h1,h2{margin:0;font-weight:400}
+.hd{padding:34px 32px 0}
+.hd-in{max-width:720px;margin:0 auto;display:flex;justify-content:space-between;align-items:baseline;gap:20px;flex-wrap:wrap;
+  border-bottom:1px solid var(--hair);padding-bottom:16px}
+.mark{font-size:12px;letter-spacing:.34em;color:var(--ink2);border:0}
+.mini{display:flex;gap:20px;font-size:11.5px;letter-spacing:.1em;flex-wrap:wrap}
+.mini a{border:0;color:var(--ink2)}
+.intro{max-width:720px;margin:0 auto;padding:86px 32px 20px;text-align:left}
+.kicker{font-size:11px;letter-spacing:.34em;color:var(--seal);margin:0 0 46px}
+.intro h1{font-size:clamp(26px,3.6vw,34px);line-height:2;letter-spacing:.18em;max-width:16em}
+.lead{font-size:14.5px;color:var(--ink2);max-width:30em;margin:36px 0 0;line-height:2.4}
+.act{margin-top:44px;display:flex;gap:28px;align-items:center;flex-wrap:wrap;font-size:13px}
+.btn{border:1px solid var(--ink);padding:11px 26px;font-size:12px;letter-spacing:.24em;background:transparent;color:var(--ink)}
+.btn:hover{background:var(--ink);color:var(--paper)}
+.lnk{border-bottom:1px solid var(--ink);padding-bottom:2px;font-size:12.5px;letter-spacing:.08em}
+.body{max-width:720px;margin:0 auto;padding:64px 32px 0}
+.pt{padding:0 0 52px;position:relative}
+.pt .no{font-size:11px;letter-spacing:.4em;color:var(--seal);margin:0 0 10px}
+.pt h2{font-size:18px;letter-spacing:.12em;line-height:1.9;margin-bottom:12px;padding-left:14px;border-left:2px solid var(--ink)}
+.pt p{margin:0;color:var(--ink2);font-size:14.8px;line-height:2.4}
+.qa{max-width:720px;margin:0 auto;padding:12px 32px 30px;border-top:1px solid var(--hair)}
+.qa h2{font-size:12px;letter-spacing:.34em;color:var(--seal);margin:44px 0 26px}
+.qa details{padding:18px 0;border-bottom:1px solid var(--hair)}
+.qa summary{cursor:pointer;list-style:none;font-size:15.5px;letter-spacing:.06em;line-height:1.9}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary:after{content:"▽";float:right;color:var(--ink2);font-size:10px;margin-top:6px}
+.qa details[open] summary:after{content:"△"}
+.qa details p{margin:14px 0 0;color:var(--ink2);font-size:14.2px;line-height:2.3}
+.next{max-width:720px;margin:0 auto;padding:34px 32px 80px}
+.next h2{font-size:12px;letter-spacing:.34em;color:var(--seal);margin-bottom:22px}
+.next ul{list-style:none;padding:0;margin:0}
+.next li{padding:14px 0;border-bottom:1px dotted var(--hair);font-size:14.5px}
+.next li a{border:0}
+.cta{background:#efeee7;padding:70px 32px;text-align:center}
+.cta h2{font-size:20px;letter-spacing:.14em;line-height:2;max-width:24em;margin:0 auto 16px}
+.cta p{color:var(--ink2);font-size:14px;max-width:32em;margin:0 auto 24px;line-height:2.2}
+.cta .tel a{border-bottom:1px solid var(--seal);color:var(--seal);font-size:15px;letter-spacing:.1em}
+.ft{background:#f0eee6;padding:40px 32px 60px;font-size:12px;color:#6d6b63}
+.ft>*{max-width:720px;margin-left:auto;margin-right:auto}
+.gmap-t{font-size:10.5px;letter-spacing:.32em;color:var(--seal);margin:0 0 16px}
+.gmap-cols{display:grid;grid-template-columns:repeat(2,1fr);gap:16px 40px}
+.gmap-h{font-size:11.5px;letter-spacing:.16em;margin:0 0 6px;color:var(--ink)}
+.gmap ul{list-style:none;margin:0;padding:0}
+.gmap li{margin:2px 0;font-size:12px;line-height:1.9}
+.gmap a{border:0;color:#6d6b63}
+.fine{border-top:1px solid var(--hair);margin-top:24px;padding-top:16px;font-size:11px;line-height:2;color:#8b8981}
+.callbar{display:none}
+@media(max-width:620px){
+  body{padding-bottom:54px;font-size:15px}
+  .hd{padding:24px 20px 0}
+  .intro{padding:56px 20px 16px}
+  .intro h1{font-size:24px;letter-spacing:.1em;line-height:1.9}
+  .body,.qa,.next{padding-left:20px;padding-right:20px}
+  .gmap-cols{grid-template-columns:1fr}
+  .callbar{display:block;position:fixed;left:0;right:0;bottom:0;background:var(--ink);color:var(--paper);text-align:center;padding:14px;font-size:13.5px;letter-spacing:.12em;z-index:40;border:0}
+}
+/* 名片块配色 */
+.bio-sec{--bio-accent:#9c3b2e;}.bio-sec .bio-qr img{background:#fff}

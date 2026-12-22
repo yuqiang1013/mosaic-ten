@@ -1,0 +1,72 @@
+/* 10 书信体 —— 奶白信纸、横线、窄页、落款与印章 */
+:root{--paper:#fdfaf3;--ink:#2b2721;--ink2:#57503f;--line:#e4dcc8;--blue:#2d4a7c;--stamp:#b04a3a}
+*{box-sizing:border-box}
+html{background:#efe9db}
+body{margin:0 auto;max-width:760px;background:var(--paper);color:var(--ink);
+  font-family:"Kaiti SC","Songti SC","Noto Serif SC",Georgia,serif;font-size:16px;line-height:2.35;
+  box-shadow:0 0 0 1px rgba(0,0,0,.06),0 10px 40px rgba(0,0,0,.09);
+  background-image:repeating-linear-gradient(180deg,transparent 0 39px,var(--line) 39px 40px);
+  background-position:0 8px}
+a{color:var(--blue);text-decoration:none;border-bottom:1px solid rgba(45,74,124,.4)}
+a:hover{color:var(--stamp);border-color:var(--stamp)}
+h1,h2{margin:0;font-weight:400}
+.hd{border-bottom:1px solid var(--line);padding:26px 40px 16px;background:rgba(253,250,243,.95)}
+.hd-in{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
+.mark{font-size:12.5px;letter-spacing:.3em;color:var(--stamp);border:0}
+.mark:after{content:" 亲启";color:var(--ink2);letter-spacing:.1em;font-size:11px}
+.mini{display:flex;gap:18px;font-size:11.5px;flex-wrap:wrap;color:var(--ink2)}
+.mini a{border:0;color:var(--ink2)}
+.intro{padding:64px 40px 24px}
+.kicker{font-size:12px;letter-spacing:.14em;color:var(--ink2);margin:0 0 30px;text-align:right}
+.intro h1{font-size:clamp(24px,3.6vw,32px);line-height:1.9;letter-spacing:.04em;max-width:20em}
+.lead{font-size:15.5px;color:var(--ink2);max-width:34em;margin:26px 0 0;text-indent:2em}
+.act{margin-top:34px;display:flex;gap:20px;align-items:center;flex-wrap:wrap;font-size:13.5px}
+.btn{border:1px solid var(--ink);background:transparent;color:var(--ink);padding:10px 24px;font-size:13px;letter-spacing:.12em;font-family:inherit}
+.btn:hover{background:var(--ink);color:var(--paper)}
+.lnk{border-bottom:1px solid var(--blue);padding-bottom:1px;font-size:13px}
+.body{padding:30px 40px 0}
+.pt{padding:0 0 40px}
+.pt .no{font-size:12px;letter-spacing:.2em;color:var(--stamp);margin:0 0 6px}
+.pt h2{font-size:19px;line-height:1.8;letter-spacing:.04em;margin-bottom:8px}
+.pt h2:before{content:"— ";color:var(--stamp)}
+.pt p{margin:0;color:var(--ink2);font-size:15.3px;text-indent:2em}
+.qa{padding:16px 40px 10px;border-top:1px solid var(--line);margin-top:8px}
+.qa h2{font-size:12px;letter-spacing:.24em;color:var(--stamp);margin:26px 0 16px}
+.qa details{padding:12px 0;border-bottom:1px solid var(--line)}
+.qa summary{cursor:pointer;list-style:none;font-size:15.5px}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary:before{content:"问：";color:var(--stamp)}
+.qa details p{margin:10px 0 0;color:var(--ink2);font-size:14.8px}
+.qa details p:before{content:"答：";color:var(--blue)}
+.next{padding:26px 40px 30px}
+.next h2{font-size:12px;letter-spacing:.24em;color:var(--stamp);margin-bottom:14px}
+.next ul{list-style:none;padding:0;margin:0}
+.next li{padding:9px 0;border-bottom:1px dotted var(--line);font-size:14.5px}
+.next li a{border:0}
+.cta{padding:44px 40px 50px;border-top:1px solid var(--line);background:rgba(255,255,255,.5);position:relative}
+.cta h2{font-size:18px;line-height:1.9;max-width:24em;margin-bottom:10px}
+.cta p{color:var(--ink2);font-size:14.5px;max-width:32em;margin:0 0 18px}
+.cta .tel a{font-size:16px;letter-spacing:.04em;border-bottom:1px solid var(--stamp);color:var(--stamp)}
+.cta:after{content:"俞强";position:absolute;right:44px;bottom:26px;width:74px;height:74px;border:2px solid rgba(176,74,58,.55);
+  border-radius:50%;display:flex;align-items:center;justify-content:center;color:rgba(176,74,58,.75);
+  font-size:15px;letter-spacing:.1em;transform:rotate(-9deg);font-family:"Songti SC",serif}
+.ft{padding:30px 40px 44px;background:#f4efe2;font-size:12px;color:#6d6553}
+.gmap-t{font-size:11px;letter-spacing:.18em;color:var(--stamp);margin:0 0 14px}
+.gmap-cols{display:grid;grid-template-columns:repeat(2,1fr);gap:14px 30px}
+.gmap-h{font-size:11.5px;color:var(--ink);margin:0 0 5px;letter-spacing:.08em}
+.gmap ul{list-style:none;margin:0;padding:0}
+.gmap li{margin:2px 0;font-size:12px;line-height:1.8}
+.gmap a{border:0;color:#6d6553}
+.fine{border-top:1px solid var(--line);margin-top:20px;padding-top:14px;font-size:10.8px;line-height:1.9;color:#8a8270}
+.callbar{display:none}
+@media(max-width:680px){
+  body{padding-bottom:52px;font-size:15.5px}
+  .intro,.body,.qa,.next{padding-left:22px;padding-right:22px}
+  .intro{padding-top:36px}
+  .intro h1{font-size:23px;line-height:1.8}
+  .gmap-cols{grid-template-columns:1fr}
+  .cta:after{display:none}
+  .callbar{display:block;position:fixed;left:0;right:0;bottom:0;background:var(--ink);color:var(--paper);text-align:center;padding:13px;font-size:13.5px;z-index:40;border:0}
+}
+/* 名片块配色 */
+.bio-sec{--bio-accent:#b04a3a;}.bio-sec .bio-qr img{background:#fff}
